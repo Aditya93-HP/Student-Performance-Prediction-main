@@ -6,8 +6,7 @@
 - [Technology Stack](#technology-stack)
 - [Getting Started](#getting-started)
 - [Installation Steps](#installation-steps)
-  - [Option 1: Installation from GitHub](#option-1-installation-from-github)
-  - [Option 2: Installation from DockerHub](#option-2-installation-from-dockerhub)
+  - [Installation from GitHub](#option-1-installation-from-github)
 - [Setup](#setup)
   - [MLflow Tracking](#mlflow-tracking)
 - [Usage and Configuration](#usage-and-configuration)
@@ -55,7 +54,7 @@ To get a local copy up and running follow these simple example steps.
 
 ## Installation Steps
 
-### Option 1: Installation from GitHub
+ Installation from GitHub
 
 Follow these steps to install and set up the project directly from the GitHub repository:
 
