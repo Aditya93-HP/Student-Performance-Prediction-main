@@ -65,7 +65,7 @@ Follow these steps to install and set up the project directly from the GitHub re
    - Navigate to the directory where you want to install the project.
    - Run the following command to clone the GitHub repository:
      ```
-     git clone https://github.com/shubhamprajapati241/End-to-End-Student-Performance-Prediction
+     git clone https://github.com/Aditya93-HP/Student-Performance-Prediction-main
      ```
 
 2. **Create a Virtual Environment** (Optional but recommended)
@@ -154,7 +154,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-Aditya Gundeti - [@gundetiaditya03@gmail.com](gundetiaditya03@gmail.com)
+Aditya Gundeti - [gundetiaditya03@gmail.com](gundetiaditya03@gmail.com)
 
 ## Acknowledgements
 
