@@ -105,27 +105,6 @@ Follow these steps to install and set up the project directly from the GitHub re
 
 <br><br>
 
-### Option 2: Installation from DockerHub
-
-If you prefer to use Docker, you can install and run the project using a Docker container from DockerHub:
-
-1. **Pull the Docker Image**
-
-   - Open your terminal or command prompt.
-   - Run the following command to pull the Docker image from DockerHub:
-     ```
-     docker pull shubhamprajapati7748/student-app:latest
-     ```
-
-2. **Run the Docker Container**
-
-   - Start the Docker container by running the following command, and mapping any necessary ports:
-     ```
-     docker run -p 5000:5000 shubhamprajapati7748/student-app
-     ```
-
-3. **Access the Project**
-   - Open a web browser or the appropriate client to access the project.
 
 ## Setup
 
@@ -175,7 +154,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-Shubham Prajapati - [@shubhamprajapati7748@gmail.com](shubhamprajapati7748@gmail.com)
+Aditya Gundeti - [@gundetiaditya03@gmail.com](gundetiaditya03@gmail.com)
 
 ## Acknowledgements
 
